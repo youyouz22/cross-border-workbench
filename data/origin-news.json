@@ -1,12 +1,27 @@
 [
  {
-  "id": 950866617,
-  "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+  "id": 89740633,
+  "title": "'Knock louder!' - Parcel delivery firms face stricter rules",
   "source": "BBC Business",
   "impact": "中影响",
   "country": "全球",
   "category": "其他",
-  "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
+  "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+  "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-08",
+  "_real_date": "2026-12-08",
+  "realPubDate": "2026-12-08",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 247954904,
+  "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "全球",
+  "category": "其他",
+  "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
   "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
   "publishedAt": "2026-12-08",
   "_real_date": "2026-12-08",
@@ -15,13 +30,28 @@
   "ecommerceImpact": true
  },
  {
-  "id": 910633394,
-  "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+  "id": 990863271,
+  "title": "India to release bulk whisky held in trade tariff row",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "全球",
+  "category": "关税",
+  "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+  "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-08",
+  "_real_date": "2026-12-08",
+  "realPubDate": "2026-12-08",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 814564944,
+  "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
   "source": "BBC Business",
   "impact": "中影响",
   "country": "全球",
   "category": "其他",
-  "summary": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
+  "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
   "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
   "publishedAt": "2026-12-08",
   "_real_date": "2026-12-08",
@@ -30,7 +60,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 490841967,
+  "id": 44832916,
   "title": "More than 10,000 homes built on flood-risk land this year",
   "source": "BBC Business",
   "impact": "中影响",
@@ -45,7 +75,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 794627576,
+  "id": 579635775,
   "title": "Moment French billionaire is slapped in the face as he arrives at court",
   "source": "BBC Business",
   "impact": "中影响",
@@ -60,8 +90,8 @@
   "ecommerceImpact": true
  },
  {
-  "id": 577733042,
-  "title": "'I was frustrated at times but our set-up works': The couples whose careers seesaw",
+  "id": 570580951,
+  "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
   "source": "BBC Business",
   "impact": "中影响",
   "country": "全球",
@@ -75,13 +105,13 @@
   "ecommerceImpact": true
  },
  {
-  "id": 976303096,
-  "title": "Germany facing watershed as far-right AfD nears real power for first time",
+  "id": 406065725,
+  "title": "Far right takes power in German state for first time since World War Two",
   "source": "BBC World",
   "impact": "中影响",
   "country": "德国",
   "category": "政策",
-  "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+  "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
   "publishedAt": "2026-12-08",
   "_real_date": "2026-12-08",
@@ -90,7 +120,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 504524641,
+  "id": 73186318,
   "title": "Two years after Assad, optimism gives way to realism in Syria",
   "source": "BBC World",
   "impact": "中影响",
@@ -105,7 +135,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 436908819,
+  "id": 91528999,
   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
   "source": "BBC World",
   "impact": "中影响",
@@ -120,7 +150,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 63839457,
+  "id": 847971352,
   "title": "North Koreans told to use app to donate for warships",
   "source": "BBC World",
   "impact": "中影响",
@@ -135,8 +165,8 @@
   "ecommerceImpact": true
  },
  {
-  "id": 805446676,
-  "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+  "id": 887840338,
+  "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
   "source": "BBC World",
   "impact": "中影响",
   "country": "全球",
@@ -150,7 +180,22 @@
   "ecommerceImpact": true
  },
  {
-  "id": 435702151,
+  "id": 174171897,
+  "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+  "source": "BBC World",
+  "impact": "中影响",
+  "country": "英国",
+  "category": "政策",
+  "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+  "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-08",
+  "_real_date": "2026-12-08",
+  "realPubDate": "2026-12-08",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 379802671,
   "title": "Indigenous deaths in custody jump to record level in Australia",
   "source": "BBC World",
   "impact": "中影响",
@@ -165,7 +210,22 @@
   "ecommerceImpact": true
  },
  {
-  "id": 161295033,
+  "id": 849075723,
+  "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+  "source": "BBC World",
+  "impact": "中影响",
+  "country": "全球",
+  "category": "其他",
+  "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+  "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-08",
+  "_real_date": "2026-12-08",
+  "realPubDate": "2026-12-08",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 463027146,
   "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
   "source": "BBC World",
   "impact": "中影响",
@@ -173,66 +233,6 @@
   "category": "其他",
   "summary": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
   "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss",
-  "publishedAt": "2026-12-08",
-  "_real_date": "2026-12-08",
-  "realPubDate": "2026-12-08",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 7197842,
-  "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
-  "source": "NYTimes Business",
-  "impact": "中影响",
-  "country": "全球",
-  "category": "其他",
-  "summary": "The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.",
-  "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
-  "publishedAt": "2026-12-08",
-  "_real_date": "2026-12-08",
-  "realPubDate": "2026-12-08",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 184471301,
-  "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
-  "source": "NYTimes Business",
-  "impact": "中影响",
-  "country": "全球",
-  "category": "其他",
-  "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and othe",
-  "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-  "publishedAt": "2026-12-08",
-  "_real_date": "2026-12-08",
-  "realPubDate": "2026-12-08",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 296148709,
-  "title": "The Women Who Built Japan’s Economy Now Struggle to Get By",
-  "source": "NYTimes Business",
-  "impact": "中影响",
-  "country": "日本",
-  "category": "政策",
-  "summary": "Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious.",
-  "url": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
-  "publishedAt": "2026-12-08",
-  "_real_date": "2026-12-08",
-  "realPubDate": "2026-12-08",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 473872405,
-  "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
-  "source": "NYTimes Business",
-  "impact": "中影响",
-  "country": "全球",
-  "category": "平台",
-  "summary": "Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.",
-  "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
   "publishedAt": "2026-12-08",
   "_real_date": "2026-12-08",
   "realPubDate": "2026-12-08",
