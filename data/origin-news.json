@@ -1,6 +1,6 @@
 [
  {
-  "id": 732267164,
+  "id": 848443278,
   "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
   "source": "BBC Business",
   "impact": "中影响",
@@ -15,23 +15,8 @@
   "ecommerceImpact": true
  },
  {
-  "id": 979299161,
-  "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-  "source": "BBC Business",
-  "impact": "中影响",
-  "country": "全球",
-  "category": "其他",
-  "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
-  "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-  "publishedAt": "2026-12-09",
-  "_real_date": "2026-12-09",
-  "realPubDate": "2026-12-09",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 526507234,
-  "title": "Anthropic blocks Claude AI from being used to crack security systems",
+  "id": 945611478,
+  "title": "Anthropic tries to block Claude AI from being used to crack security systems",
   "source": "BBC Business",
   "impact": "中影响",
   "country": "全球",
@@ -45,7 +30,22 @@
   "ecommerceImpact": true
  },
  {
-  "id": 280570972,
+  "id": 222962461,
+  "title": "Are you one of the millions who will get a £10 Christmas bonus?",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "全球",
+  "category": "其他",
+  "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
+  "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-09",
+  "_real_date": "2026-12-09",
+  "realPubDate": "2026-12-09",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 253985050,
   "title": "A resurgence for the soap that grows on trees",
   "source": "BBC Business",
   "impact": "中影响",
@@ -60,7 +60,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 825597901,
+  "id": 758181358,
   "title": "Ferrari boss says controversial EV was launched in wrong colour",
   "source": "BBC Business",
   "impact": "中影响",
@@ -75,7 +75,22 @@
   "ecommerceImpact": true
  },
  {
-  "id": 805222354,
+  "id": 62767362,
+  "title": "L&G confirms it will lose more than 300 staff",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "全球",
+  "category": "其他",
+  "summary": "The latest announcement is part of the company's job cuts plan unveiled in September.",
+  "url": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-09",
+  "_real_date": "2026-12-09",
+  "realPubDate": "2026-12-09",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 566349889,
   "title": "Living wage campaign sets higher rate for 2027",
   "source": "BBC Business",
   "impact": "中影响",
@@ -90,7 +105,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 77921493,
+  "id": 278635929,
   "title": "'Oil costs are so high I boil a kettle to wash up'",
   "source": "BBC Business",
   "impact": "中影响",
@@ -105,8 +120,8 @@
   "ecommerceImpact": true
  },
  {
-  "id": 832265073,
-  "title": "Fears over climate change impact on sugar prices",
+  "id": 995196997,
+  "title": "Could climate change push up sugar prices?",
   "source": "BBC Business",
   "impact": "中影响",
   "country": "全球",
@@ -120,7 +135,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 978258789,
+  "id": 1541855,
   "title": "Toy swap event cuts Christmas costs and waste",
   "source": "BBC Business",
   "impact": "中影响",
@@ -135,7 +150,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 301847291,
+  "id": 461569623,
   "title": "'Sikh temple helped my mum at Christmas'",
   "source": "BBC Business",
   "impact": "中影响",
@@ -150,14 +165,14 @@
   "ecommerceImpact": true
  },
  {
-  "id": 980843440,
-  "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+  "id": 263834005,
+  "title": "Iran in public shutdown over flu outbreak and gas shortages",
   "source": "BBC World",
   "impact": "中影响",
   "country": "全球",
   "category": "其他",
-  "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
-  "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+  "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+  "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
   "publishedAt": "2026-12-09",
   "_real_date": "2026-12-09",
   "realPubDate": "2026-12-09",
@@ -165,7 +180,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 888952237,
+  "id": 315354418,
   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
   "source": "BBC World",
   "impact": "中影响",
@@ -180,14 +195,29 @@
   "ecommerceImpact": true
  },
  {
-  "id": 549627734,
-  "title": "Iran in public shutdown over flu outbreak and gas shortages",
+  "id": 884179505,
+  "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+  "source": "BBC World",
+  "impact": "中影响",
+  "country": "日本",
+  "category": "政策",
+  "summary": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
+  "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-09",
+  "_real_date": "2026-12-09",
+  "realPubDate": "2026-12-09",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 268730973,
+  "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
   "source": "BBC World",
   "impact": "中影响",
   "country": "全球",
   "category": "其他",
-  "summary": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure.",
-  "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+  "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+  "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
   "publishedAt": "2026-12-09",
   "_real_date": "2026-12-09",
   "realPubDate": "2026-12-09",
@@ -195,44 +225,14 @@
   "ecommerceImpact": true
  },
  {
-  "id": 961092138,
-  "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+  "id": 419329029,
+  "title": "TikTok first company to be fined under Australia's social media ban",
   "source": "BBC World",
   "impact": "中影响",
   "country": "全球",
-  "category": "其他",
-  "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire. ",
-  "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-  "publishedAt": "2026-12-09",
-  "_real_date": "2026-12-09",
-  "realPubDate": "2026-12-09",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 721484492,
-  "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
-  "source": "NYTimes Business",
-  "impact": "中影响",
-  "country": "美国",
-  "category": "关税/政策",
-  "summary": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
-  "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
-  "publishedAt": "2026-12-09",
-  "_real_date": "2026-12-09",
-  "realPubDate": "2026-12-09",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 50643781,
-  "title": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
-  "source": "NYTimes Business",
-  "impact": "中影响",
-  "country": "全球",
-  "category": "其他",
-  "summary": "A former flight attendant used a fake badge claiming he was a pilot in order to get hundreds of free flights for more than four years, prosecutors said.",
-  "url": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
+  "category": "平台",
+  "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+  "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
   "publishedAt": "2026-12-09",
   "_real_date": "2026-12-09",
   "realPubDate": "2026-12-09",
