@@ -1,6 +1,6 @@
 [
  {
-  "id": 828733272,
+  "id": 36160386,
   "title": "UK economy stalls in October but overall growth robust",
   "source": "BBC Business",
   "impact": "中影响",
@@ -15,7 +15,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 191882653,
+  "id": 899219931,
   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
   "source": "BBC Business",
   "impact": "中影响",
@@ -30,7 +30,22 @@
   "ecommerceImpact": true
  },
  {
-  "id": 867642590,
+  "id": 689508309,
+  "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "全球",
+  "category": "其他",
+  "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+  "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-11",
+  "_real_date": "2026-12-11",
+  "realPubDate": "2026-12-11",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 627977893,
   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
   "source": "BBC Business",
   "impact": "中影响",
@@ -45,52 +60,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 137215454,
-  "title": "NHS contract with Palantir to cost three times original estimate",
-  "source": "BBC Business",
-  "impact": "中影响",
-  "country": "全球",
-  "category": "其他",
-  "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
-  "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-  "publishedAt": "2026-12-11",
-  "_real_date": "2026-12-11",
-  "realPubDate": "2026-12-11",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 956184620,
-  "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-  "source": "BBC Business",
-  "impact": "中影响",
-  "country": "全球",
-  "category": "其他",
-  "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
-  "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-  "publishedAt": "2026-12-11",
-  "_real_date": "2026-12-11",
-  "realPubDate": "2026-12-11",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 477791860,
-  "title": "Why packaging is becoming collectable",
-  "source": "BBC Business",
-  "impact": "中影响",
-  "country": "全球",
-  "category": "其他",
-  "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-  "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-  "publishedAt": "2026-12-11",
-  "_real_date": "2026-12-11",
-  "realPubDate": "2026-12-11",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 863637568,
+  "id": 444333740,
   "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
   "source": "BBC Business",
   "impact": "中影响",
@@ -105,7 +75,52 @@
   "ecommerceImpact": true
  },
  {
-  "id": 664457748,
+  "id": 845126548,
+  "title": "Why packaging is becoming collectable",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "全球",
+  "category": "其他",
+  "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+  "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-11",
+  "_real_date": "2026-12-11",
+  "realPubDate": "2026-12-11",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 6265748,
+  "title": "NHS contract with Palantir to cost three times original estimate",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "全球",
+  "category": "其他",
+  "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
+  "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-11",
+  "_real_date": "2026-12-11",
+  "realPubDate": "2026-12-11",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 320613247,
+  "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "全球",
+  "category": "其他",
+  "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+  "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-11",
+  "_real_date": "2026-12-11",
+  "realPubDate": "2026-12-11",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 505139555,
   "title": "What GWR renationalisation means for passengers",
   "source": "BBC Business",
   "impact": "中影响",
@@ -120,7 +135,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 160221525,
+  "id": 315000587,
   "title": "Who is Time Person of The Year Dario Amodei?",
   "source": "BBC Business",
   "impact": "中影响",
@@ -135,7 +150,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 332537802,
+  "id": 482598382,
   "title": "Mice destroy £10k of donated toys before Christmas",
   "source": "BBC Business",
   "impact": "中影响",
@@ -150,7 +165,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 315002144,
+  "id": 599012638,
   "title": "Christmas gifts donated for 1,400 children",
   "source": "BBC Business",
   "impact": "中影响",
@@ -165,7 +180,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 81716795,
+  "id": 709708467,
   "title": "We are championing 'overlooked' independent businesses",
   "source": "BBC Business",
   "impact": "中影响",
@@ -180,13 +195,13 @@
   "ecommerceImpact": true
  },
  {
-  "id": 582907428,
-  "title": "Car bomb kills Ukrainian general in centre of Kyiv",
+  "id": 702432230,
+  "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
   "source": "BBC World",
   "impact": "中影响",
   "country": "全球",
   "category": "其他",
-  "summary": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
+  "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
   "publishedAt": "2026-12-11",
   "_real_date": "2026-12-11",
@@ -195,7 +210,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 487393335,
+  "id": 496933896,
   "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
   "source": "BBC World",
   "impact": "中影响",
@@ -210,7 +225,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 537937739,
+  "id": 910247782,
   "title": "Eritreans flee to the mountains as military call-up intensifies",
   "source": "BBC World",
   "impact": "中影响",
@@ -218,21 +233,6 @@
   "category": "其他",
   "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
   "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-  "publishedAt": "2026-12-11",
-  "_real_date": "2026-12-11",
-  "realPubDate": "2026-12-11",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 615939696,
-  "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-  "source": "BBC World",
-  "impact": "中影响",
-  "country": "全球",
-  "category": "其他",
-  "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-  "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
   "publishedAt": "2026-12-11",
   "_real_date": "2026-12-11",
   "realPubDate": "2026-12-11",
