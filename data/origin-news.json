@@ -1,6 +1,6 @@
 [
  {
-  "id": 138880541,
+  "id": 388341434,
   "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
   "source": "BBC Business",
   "impact": "中影响",
@@ -15,7 +15,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 731707709,
+  "id": 661217359,
   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
   "source": "BBC Business",
   "impact": "中影响",
@@ -30,7 +30,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 141846840,
+  "id": 973255561,
   "title": "Pay growth fails to outstrip price rises for first time in more than three years",
   "source": "BBC Business",
   "impact": "中影响",
@@ -45,7 +45,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 459618077,
+  "id": 846622153,
   "title": "Tesla's self-driving system approved for whole of EU",
   "source": "BBC Business",
   "impact": "中影响",
@@ -60,7 +60,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 961843945,
+  "id": 991985129,
   "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
   "source": "BBC Business",
   "impact": "中影响",
@@ -75,7 +75,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 626230892,
+  "id": 728050978,
   "title": "Will the Nvidia scandal help rival chip makers?",
   "source": "BBC Business",
   "impact": "中影响",
@@ -90,7 +90,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 904017489,
+  "id": 579603299,
   "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
   "source": "BBC Business",
   "impact": "中影响",
@@ -105,7 +105,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 146624153,
+  "id": 962669675,
   "title": "Car finance compensation scheme axed - how does it affect you?",
   "source": "BBC Business",
   "impact": "中影响",
@@ -120,7 +120,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 620906928,
+  "id": 513005368,
   "title": "UK electric vehicle sales target to be cut by government",
   "source": "BBC Business",
   "impact": "中影响",
@@ -135,7 +135,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 363371047,
+  "id": 592696627,
   "title": "Billionaire Warren Buffett leaves millions for longtime employees",
   "source": "BBC Business",
   "impact": "中影响",
@@ -150,7 +150,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 377935668,
+  "id": 251805046,
   "title": "First major redesign of euro banknotes revealed",
   "source": "BBC Business",
   "impact": "中影响",
@@ -165,7 +165,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 201825290,
+  "id": 574569140,
   "title": "US signs trade deals with Vietnam and India at G20",
   "source": "BBC Business",
   "impact": "中影响",
@@ -180,7 +180,22 @@
   "ecommerceImpact": true
  },
  {
-  "id": 34779615,
+  "id": 961267588,
+  "title": "Credit union closes as members' savings returned",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "全球",
+  "category": "其他",
+  "summary": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
+  "url": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-15",
+  "_real_date": "2026-12-15",
+  "realPubDate": "2026-12-15",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 741901578,
   "title": "Families rethink festive spend as budgets tighten",
   "source": "BBC Business",
   "impact": "中影响",
@@ -195,7 +210,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 104819879,
+  "id": 281073544,
   "title": "Mis-sold car finance scheme scrapped - what happens now?",
   "source": "BBC Business",
   "impact": "中影响",
@@ -210,29 +225,14 @@
   "ecommerceImpact": true
  },
  {
-  "id": 950825955,
-  "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+  "id": 282322555,
+  "title": "Russia and Ukraine begin largest prisoner exchange of the war",
   "source": "BBC World",
   "impact": "中影响",
-  "country": "美国",
-  "category": "关税/政策",
-  "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-  "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-  "publishedAt": "2026-12-15",
-  "_real_date": "2026-12-15",
-  "realPubDate": "2026-12-15",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 833437947,
-  "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-  "source": "BBC World",
-  "impact": "中影响",
-  "country": "美国",
-  "category": "关税/政策",
-  "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-  "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+  "country": "全球",
+  "category": "其他",
+  "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+  "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
   "publishedAt": "2026-12-15",
   "_real_date": "2026-12-15",
   "realPubDate": "2026-12-15",
