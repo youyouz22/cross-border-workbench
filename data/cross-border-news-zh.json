@@ -1,7 +1,7 @@
 [
  {
-  "id": 681275845,
-  "title": "UK inflation rate remains at 3.6%",
+  "id": 224818433,
+  "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
   "source": "BBC Business",
   "impact": "中影响",
   "country": "英国",
@@ -15,7 +15,22 @@
   "ecommerceImpact": true
  },
  {
-  "id": 298837518,
+  "id": 41361284,
+  "title": "What is happening to UK prices?",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "英国",
+  "category": "政策",
+  "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+  "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-16",
+  "_real_date": "2026-12-16",
+  "realPubDate": "2026-12-16",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 915487609,
   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
   "source": "BBC Business",
   "impact": "中影响",
@@ -30,7 +45,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 294621392,
+  "id": 969872583,
   "title": "Government to propose £150 fee on all households to fund BBC",
   "source": "BBC Business",
   "impact": "中影响",
@@ -45,7 +60,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 407004826,
+  "id": 271488590,
   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
   "source": "BBC Business",
   "impact": "中影响",
@@ -60,7 +75,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 195685233,
+  "id": 456976766,
   "title": "Tesco plans grocery deliveries by drone",
   "source": "BBC Business",
   "impact": "中影响",
@@ -75,7 +90,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 120068363,
+  "id": 871814171,
   "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
   "source": "BBC Business",
   "impact": "中影响",
@@ -90,7 +105,22 @@
   "ecommerceImpact": true
  },
  {
-  "id": 327971349,
+  "id": 967353635,
+  "title": "Is Christmas more expensive this year?",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "英国",
+  "category": "政策",
+  "summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate sta",
+  "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-16",
+  "_real_date": "2026-12-16",
+  "realPubDate": "2026-12-16",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 520203876,
   "title": "'December is our harvest' - the traders making hay at the busiest time of year",
   "source": "BBC Business",
   "impact": "中影响",
@@ -105,7 +135,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 197554248,
+  "id": 525813064,
   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
   "source": "BBC World",
   "impact": "中影响",
@@ -120,7 +150,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 877165842,
+  "id": 527702026,
   "title": "G20 exposes rifts between Trump and allies on Russia",
   "source": "BBC World",
   "impact": "中影响",
@@ -135,44 +165,14 @@
   "ecommerceImpact": true
  },
  {
-  "id": 645173098,
-  "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-  "source": "BBC World",
-  "impact": "中影响",
-  "country": "美国",
-  "category": "关税/政策",
-  "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
-  "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
-  "publishedAt": "2026-12-16",
-  "_real_date": "2026-12-16",
-  "realPubDate": "2026-12-16",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 493008287,
-  "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+  "id": 303177422,
+  "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
   "source": "BBC World",
   "impact": "中影响",
   "country": "",
   "category": "其他",
-  "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
-  "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-  "publishedAt": "2026-12-16",
-  "_real_date": "2026-12-16",
-  "realPubDate": "2026-12-16",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 567641789,
-  "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
-  "source": "BBC World",
-  "impact": "中影响",
-  "country": "",
-  "category": "其他",
-  "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
-  "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+  "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+  "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
   "publishedAt": "2026-12-16",
   "_real_date": "2026-12-16",
   "realPubDate": "2026-12-16",
