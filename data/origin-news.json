@@ -1,6 +1,6 @@
 [
  {
-  "id": 141432173,
+  "id": 996292171,
   "title": "Why some cyclists run red lights - and what could stop them",
   "source": "BBC Business",
   "impact": "中影响",
@@ -15,7 +15,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 915104714,
+  "id": 439788691,
   "title": "Crypto thefts soar past $9bn to new high, researchers say",
   "source": "BBC Business",
   "impact": "中影响",
@@ -30,7 +30,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 115199435,
+  "id": 690029878,
   "title": "Amazon versus Walmart – the race for faster delivery",
   "source": "BBC Business",
   "impact": "中影响",
@@ -45,7 +45,37 @@
   "ecommerceImpact": true
  },
  {
-  "id": 578539719,
+  "id": 744977965,
+  "title": "'Judge me on the cost of living' says PM",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "全球",
+  "category": "其他",
+  "summary": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
+  "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-18",
+  "_real_date": "2026-12-18",
+  "realPubDate": "2026-12-18",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 254997721,
+  "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+  "source": "BBC World",
+  "impact": "中影响",
+  "country": "美国",
+  "category": "关税/政策",
+  "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+  "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-18",
+  "_real_date": "2026-12-18",
+  "realPubDate": "2026-12-18",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 281474271,
   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
   "source": "BBC World",
   "impact": "中影响",
@@ -60,8 +90,8 @@
   "ecommerceImpact": true
  },
  {
-  "id": 105400913,
-  "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+  "id": 569462030,
+  "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
   "source": "BBC World",
   "impact": "中影响",
   "country": "全球",
@@ -75,7 +105,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 754601552,
+  "id": 887090124,
   "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
   "source": "BBC World",
   "impact": "中影响",
@@ -90,7 +120,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 767169442,
+  "id": 374711707,
   "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
   "source": "BBC World",
   "impact": "中影响",
@@ -105,7 +135,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 804938089,
+  "id": 818845344,
   "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
   "source": "BBC World",
   "impact": "中影响",
@@ -120,7 +150,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 421168279,
+  "id": 976017122,
   "title": "Japan Declares Its Deflationary Days Over",
   "source": "NYTimes Business",
   "impact": "中影响",
@@ -135,7 +165,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 579962208,
+  "id": 853623111,
   "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
   "source": "NYTimes Business",
   "impact": "中影响",
@@ -150,7 +180,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 257334503,
+  "id": 980444103,
   "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
   "source": "NYTimes Business",
   "impact": "中影响",
@@ -165,7 +195,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 213835228,
+  "id": 76100090,
   "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
   "source": "NYTimes Business",
   "impact": "中影响",
@@ -180,7 +210,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 589971467,
+  "id": 759654010,
   "title": "低空的「经济账」，还有哪些成本项？",
   "source": "36氪",
   "impact": "中影响",
@@ -195,7 +225,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 316522594,
+  "id": 91317576,
   "title": "洞察时空：为物理AI而生，预测地球引领跨时代万亿市场",
   "source": "36氪",
   "impact": "中影响",
@@ -203,36 +233,6 @@
   "category": "关税/政策",
   "summary": "\n \n \n  自人类诞生以来，就希望能够预测未来。AI大模型让人类第一次有能力对物理对象和物理事件进行定量化精准预测。\n  “看见世界的下一秒”将带来生产力的又一次飞跃。&nbsp;\n  交通流量预测能够改善城市运行效率，农作物产量预测能够影响全球大宗商品交易，新能源功率预测则直接关系到发电企业的经营收益……&nbsp",
   "url": "https://36kr.com/p/4116180491765253?f=rss",
-  "publishedAt": "2026-12-18",
-  "_real_date": "2026-12-18",
-  "realPubDate": "2026-12-18",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 875276784,
-  "title": "不做“幼态”童装，「CHOPIYOPI」想给儿童户外服���多一点想象力｜早期项目",
-  "source": "36氪",
-  "impact": "中影响",
-  "country": "全球",
-  "category": "物流",
-  "summary": "\n \n \n  2020年春节，疫情让都市家庭集中涌向山野。CHOPIYOPI三位创始人在一起喝咖啡时聊起，带孩子爬山、到户外运动，几乎难以在市面上买到合适衣服。彼时，传统运动大牌的童装打底多为纯棉材质，出汗后湿冷粘身；专业户外品牌的选择稀少，“能想到的只有迪卡侬，或是需要代购的Patagonia。”\n  「CHOPIY",
-  "url": "https://36kr.com/p/4116157524690690?f=rss",
-  "publishedAt": "2026-12-18",
-  "_real_date": "2026-12-18",
-  "realPubDate": "2026-12-18",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 950872765,
-  "title": "8点1氪丨2027年2月1日起，机器人将有“身份证”；泡泡玛特星星人成羊年春晚吉祥物；TikTok回应欧盟委员会罚款19.1亿欧元",
-  "source": "36氪",
-  "impact": "中影响",
-  "country": "美国",
-  "category": "关税/政策",
-  "summary": "\n \n \n  今日热点导览\n  \n   存储芯片告别普涨，部分型号价格跌回一年前\n   海底捞奖励一线员工近亿元黄金：员工称2007年起，在岗每满5年可领，有30年老员工累计领到166克\n   湖北一酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元\n   《复联5》豆瓣开分6.3，创系列评分新低\n  \n",
-  "url": "https://36kr.com/p/4116971585914889?f=rss",
   "publishedAt": "2026-12-18",
   "_real_date": "2026-12-18",
   "realPubDate": "2026-12-18",

@@ -1,6 +1,6 @@
 [
  {
-  "id": 141432173,
+  "id": 996292171,
   "title": "Why some cyclists run red lights - and what could stop them",
   "source": "BBC Business",
   "impact": "中影响",
@@ -15,7 +15,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 915104714,
+  "id": 439788691,
   "title": "Crypto thefts soar past $9bn to new high, researchers say",
   "source": "BBC Business",
   "impact": "中影响",
@@ -30,7 +30,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 115199435,
+  "id": 690029878,
   "title": "Amazon versus Walmart – the race for faster delivery",
   "source": "BBC Business",
   "impact": "中影响",
@@ -45,7 +45,37 @@
   "ecommerceImpact": true
  },
  {
-  "id": 578539719,
+  "id": 744977965,
+  "title": "'Judge me on the cost of living' says PM",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "",
+  "category": "其他",
+  "summary": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
+  "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-18",
+  "_real_date": "2026-12-18",
+  "realPubDate": "2026-12-18",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 254997721,
+  "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+  "source": "BBC World",
+  "impact": "中影响",
+  "country": "美国",
+  "category": "关税/政策",
+  "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+  "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-18",
+  "_real_date": "2026-12-18",
+  "realPubDate": "2026-12-18",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 281474271,
   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
   "source": "BBC World",
   "impact": "中影响",
@@ -60,8 +90,8 @@
   "ecommerceImpact": true
  },
  {
-  "id": 105400913,
-  "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+  "id": 569462030,
+  "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
   "source": "BBC World",
   "impact": "中影响",
   "country": "",
@@ -75,7 +105,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 754601552,
+  "id": 887090124,
   "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
   "source": "BBC World",
   "impact": "中影响",
@@ -90,7 +120,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 767169442,
+  "id": 374711707,
   "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
   "source": "BBC World",
   "impact": "中影响",
@@ -105,7 +135,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 804938089,
+  "id": 818845344,
   "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
   "source": "BBC World",
   "impact": "中影响",
@@ -120,7 +150,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 421168279,
+  "id": 976017122,
   "title": "Japan Declares Its Deflationary Days Over",
   "source": "NYTimes Business",
   "impact": "中影响",
@@ -135,7 +165,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 579962208,
+  "id": 853623111,
   "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
   "source": "NYTimes Business",
   "impact": "中影响",
@@ -143,36 +173,6 @@
   "category": "其他",
   "summary": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
   "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
-  "publishedAt": "2026-12-18",
-  "_real_date": "2026-12-18",
-  "realPubDate": "2026-12-18",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 257334503,
-  "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
-  "source": "NYTimes Business",
-  "impact": "中影响",
-  "country": "美国",
-  "category": "关税/政策",
-  "summary": "The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.",
-  "url": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html",
-  "publishedAt": "2026-12-18",
-  "_real_date": "2026-12-18",
-  "realPubDate": "2026-12-18",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 213835228,
-  "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
-  "source": "NYTimes Business",
-  "impact": "中影响",
-  "country": "",
-  "category": "其他",
-  "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-  "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
   "publishedAt": "2026-12-18",
   "_real_date": "2026-12-18",
   "realPubDate": "2026-12-18",
