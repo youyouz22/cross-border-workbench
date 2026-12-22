@@ -1,12 +1,27 @@
 [
  {
-  "id": 599552825,
+  "id": 747582495,
+  "title": "Government borrows less than expected in November",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "",
+  "category": "其他",
+  "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+  "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-22",
+  "_real_date": "2026-12-22",
+  "realPubDate": "2026-12-22",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 303551132,
   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
   "source": "BBC Business",
   "impact": "中影响",
   "country": "欧盟",
   "category": "政策",
-  "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\". ",
+  "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
   "publishedAt": "2026-12-22",
   "_real_date": "2026-12-22",
@@ -15,7 +30,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 624594850,
+  "id": 173847062,
   "title": "US passes bill to ban prediction market bets on death and war",
   "source": "BBC Business",
   "impact": "中影响",
@@ -30,7 +45,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 120575786,
+  "id": 321096334,
   "title": "'They could end up being your boss': The risks and rewards of workplace romances",
   "source": "BBC Business",
   "impact": "中影响",
@@ -45,8 +60,38 @@
   "ecommerceImpact": true
  },
  {
-  "id": 430628575,
-  "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+  "id": 836046946,
+  "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "",
+  "category": "其他",
+  "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+  "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-22",
+  "_real_date": "2026-12-22",
+  "realPubDate": "2026-12-22",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 679334778,
+  "title": "Families to miss out on free Christmas holiday clubs",
+  "source": "BBC Business",
+  "impact": "中影响",
+  "country": "",
+  "category": "其他",
+  "summary": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
+  "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-22",
+  "_real_date": "2026-12-22",
+  "realPubDate": "2026-12-22",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 934147366,
+  "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
   "source": "BBC World",
   "impact": "中影响",
   "country": "",
@@ -60,7 +105,22 @@
   "ecommerceImpact": true
  },
  {
-  "id": 752084902,
+  "id": 530299844,
+  "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+  "source": "BBC World",
+  "impact": "中影响",
+  "country": "",
+  "category": "其他",
+  "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
+  "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+  "publishedAt": "2026-12-22",
+  "_real_date": "2026-12-22",
+  "realPubDate": "2026-12-22",
+  "trendingTopics": [],
+  "ecommerceImpact": true
+ },
+ {
+  "id": 298085379,
   "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
   "source": "NYTimes Business",
   "impact": "中影响",
@@ -75,7 +135,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 739454583,
+  "id": 968108336,
   "title": "36氪首发丨斯坦福博士用生物技术做国产半导体设备零件，获东莞科创领投，天图资本三次加注",
   "source": "36氪",
   "impact": "中影响",
@@ -90,7 +150,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 441209661,
+  "id": 8844668,
   "title": "8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究",
   "source": "36氪",
   "impact": "中影响",
@@ -105,7 +165,7 @@
   "ecommerceImpact": true
  },
  {
-  "id": 49621759,
+  "id": 915643224,
   "title": "AI 硬件「Echo知音豆」：形态是媒介，记忆与上下文才是价值 | 早期项目",
   "source": "36氪",
   "impact": "中影响",
@@ -113,66 +173,6 @@
   "category": "物流",
   "summary": "\n \n \n  文 | 刘士武\n  过去两年，AI 硬件赛道最热闹的争论，几乎都围绕形态展开。\n  眼镜、胸针、录音笔、戒指，各家有各的答案，每个团队都相信自己的佩戴方式是用户唯一愿意接受的那个。\n  事实上，形态是用户能够最直观感知到的，也是最容易让用户第一时间接受的部分。但真正决定一个随身设备能不能成为个人 AI 的",
   "url": "https://36kr.com/p/4094800338911751?f=rss",
-  "publishedAt": "2026-12-22",
-  "_real_date": "2026-12-22",
-  "realPubDate": "2026-12-22",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 990304334,
-  "title": "36氪首发丨二手电商「95分」年GMV过百亿：不拼低价，靠“精致的精明”跑出高增速",
-  "source": "36氪",
-  "impact": "中影响",
-  "country": "",
-  "category": "物流",
-  "summary": "\n \n \n  二手商品并不等于“便宜”。在闲鱼和转转之外，一家从得物体系里长出来的平台，用“一物一验、一物一价”，吃下了二手市场的一块蛋糕。\n  闲置经济是消费品领域为数不多还在高速增长的赛道。即便在电商大盘增速集体放缓的这两年里，二手交易的整体规模仍保持着25%—30%以上的年均增长。当闲鱼把触角伸向“订酒店、买门票",
-  "url": "https://36kr.com/p/4115958964946696?f=rss",
-  "publishedAt": "2026-12-22",
-  "_real_date": "2026-12-22",
-  "realPubDate": "2026-12-22",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 146733769,
-  "title": "36氪首发丨Vesta 创始团队入局AI健康硬件，获红杉、险峰、愉悦等投资",
-  "source": "36氪",
-  "impact": "中影响",
-  "country": "美国",
-  "category": "关税/政策",
-  "summary": "\n \n \n  作者&nbsp;|&nbsp;乔钰杰\n  编辑&nbsp;|&nbsp;袁斯来\n  \n   本文约5000字，建议阅读12分钟&nbsp;\n  \n  硬氪获悉，AI原生健康管理公司「VILO」近日正式发布个人健康Agent——Signal OS，以及首款健康入口硬件VILO R1。公司于今年早些时候完成数",
-  "url": "https://36kr.com/p/4121476587409673?f=rss",
-  "publishedAt": "2026-12-22",
-  "_real_date": "2026-12-22",
-  "realPubDate": "2026-12-22",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 825570916,
-  "title": "AI时代最酷的生活方式，让我们在鄞州山林溪见证！",
-  "source": "36氪",
-  "impact": "中影响",
-  "country": "",
-  "category": "其他",
-  "summary": "\n \n \n  谁说创业一定要租办公室、组队、拉投资？在宁波鄞州横溪镇的「江山万里·山林溪」，我见到了一群不一样的人——\n  &amp;amp;nbsp;\n  12月18日，一场「数字游牧2.0」的分享会就在山谷里的茶室发生。50多位数字游民、青年创业者、传统转型者、出海玩家、高学历研究者、智能服务行业，一人公司创业者围",
-  "url": "https://36kr.com/p/4121299059151109?f=rss",
-  "publishedAt": "2026-12-22",
-  "_real_date": "2026-12-22",
-  "realPubDate": "2026-12-22",
-  "trendingTopics": [],
-  "ecommerceImpact": true
- },
- {
-  "id": 192650899,
-  "title": "从汽车零部件到新能源，从宁波走向全球，一个典型的制造业浙企出海样本",
-  "source": "36氪",
-  "impact": "中影响",
-  "country": "美国",
-  "category": "关税/政策",
-  "summary": "\n \n \n  同一家海外工厂，2025年全年亏损9868万元，2026年上半年却实现净利润1081万元。圣龙股份北美沃伦工厂（SLW）短短半年的财务反转，直观体现出这家汽车零部件企业出海的关键：让供应链靠近客户，用重资产守住质量交付，才能稳住订单和业绩。\n  圣龙不是一家大众熟悉的企业，但在全球汽车泵类零部件供应链上，",
-  "url": "https://36kr.com/p/4121338525683716?f=rss",
   "publishedAt": "2026-12-22",
   "_real_date": "2026-12-22",
   "realPubDate": "2026-12-22",
